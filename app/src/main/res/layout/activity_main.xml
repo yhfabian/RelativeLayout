@@ -1,0 +1,40 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp">
+
+    <!-- Judul -->
+    <TextView
+        android:id="@+id/label_welcome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Yohanes Fabian Suryolaksono\nE41241221\nTeknologi Informasi\nTeknik Informatika"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp" />
+
+    <!-- Tombol Jadwal Kuliah -->
+    <Button
+        android:id="@+id/btn_jadwal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Lihat Jadwal Kuliah"
+        android:layout_below="@id/label_welcome"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="50dp" />
+
+    <!-- Tombol Pengumuman -->
+    <Button
+        android:id="@+id/btn_Pengumuman"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/label_welcome"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="139dp"
+        android:text="Lihat Pengumuman" />
+
+
+</RelativeLayout>
+
+
