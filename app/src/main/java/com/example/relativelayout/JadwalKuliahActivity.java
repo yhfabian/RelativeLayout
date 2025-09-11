@@ -28,7 +28,7 @@ public class JadwalKuliahActivity extends AppCompatActivity {
         String jadwal = "Senin : Algoritma - 08:00\n"
                 + "Selasa : Basis Data - 10:00\n"
                 + "Rabu : Jaringan Komputer - 13:00\n"
-                + "Kamis : Mobile Programming - 08:00\n"
+                + "Kamis : Mobile Programming - 8:00\n"
                 + "Jumat : Pancasila - 09:00";
 
         listJadwal.setText(jadwal);
